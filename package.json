@@ -3,12 +3,21 @@
   "version": "1.0.50",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "bun run --watch src/index.ts"
+    "dev": "bun run --watch src/index.ts",
+    "compile": "bun build --compile --external bun-plugin-tailwind --target bun --outfile server src/index.ts"
   },
   "dependencies": {
-    "elysia": "latest"
+    "bun-plugin-tailwind": "^0.1.2",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tailwindcss": "^4.1.17"
   },
   "devDependencies": {
+    "@elysiajs/eden": "^1.4.5",
+    "@elysiajs/openapi": "^1.4.11",
+    "@elysiajs/static": "^1.4.7",
+    "elysia": "latest",
+    "@types/react-dom": "^19.2.3",
     "bun-types": "latest"
   },
   "module": "src/index.js"
